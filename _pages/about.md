@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Researcher at the Spanish Youth Council
+subtitle: Head of Research at the Spanish Youth Council and Associate Professor at Nebrija University
 
 profile:
   align: right
@@ -17,7 +17,7 @@ social: true # includes social icons at the bottom of the page
 
 I am a sociologist from the [Pablo de Olavide University](https://www.upo.es/intl/?lang=en) and I have a PhD in Transdisciplinary Research in Education from the [University of Valladolid](https://universityofvalladolid.uva.es/). I also have a Master's degree in Political and Electoral Analysis from the [University Carlos III of Madrid](https://www.uc3m.es/Inicio) and a Master's degree in Data Science from the Antonio de Nebrija University.
 
-I am an associate professor at the [Antonio de Nebrija University](https://www.nebrija.com/), where I teach a course on research methods in education. I previously worked as a Technical Advisor at the Presidency of the Government of Spain (Consejero Técnico en Presidencia del Gobierno de España).
+I am currently Head of Research at the [Spanish Youth Council](https://www.cje.org/) (CJE) and associate professor at the [Antonio de Nebrija University](https://www.nebrija.com/), where I teach a course on research methods in education. I previously worked as a Technical Advisor at the Presidency of the Government of Spain (Consejero Técnico en Presidencia del Gobierno de España).
 
 My research interests focus on families, educational inequality and the intergenerational transmission of (dis)advantages. I have also worked on issues such as child poverty, youth emancipation and gender inequalities in childhood and adolescence. In my research I use quantitative methods and I am currently deepening the use of causal inference designs.
 
